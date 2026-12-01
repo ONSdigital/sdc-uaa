@@ -31,7 +31,7 @@ spec:
             - "--port=$(DB_PORT)"
             - "--max-sigterm-delay=30s"
             - "--enable-builtin-metrics=false"
-            - "$(READ_REPLICA_INSTANCE_NAME)"
+            - "$(SQL_INSTANCE_NAME)"
           securityContext:
             runAsUser: 2  # non-root user
             allowPrivilegeEscalation: false
